@@ -20,7 +20,7 @@
 네이티브 모듈이 포함되므로 **반입 대상과 같은 OS/CPU** 에서 만들어야 한다.
 번들 파일명에 플랫폼이 박힌다 (`kordoc-offline-4.7.2-linux-x64.tar.gz`).
 
-복제하기 전에 Git 2.56.1 이상이나 운영체제 공급자가 [보안 수정 사항](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/)을 백포트한 Git을 설치하세요. 신뢰할 수 있는 저장소 주소를 사용하세요.
+복제하기 전에 Git 2.56.1 이상, 패치된 유지보수 버전 또는 운영체제 공급자가 [보안 수정 사항](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/)을 백포트한 Git을 설치하세요. 신뢰할 수 있는 저장소 주소를 사용하세요.
 
 ```bash
 git clone https://github.com/chrisryugj/kordoc.git && cd kordoc
